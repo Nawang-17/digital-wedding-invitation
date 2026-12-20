@@ -86,7 +86,7 @@ body:before{opacity:.15;background:repeating-linear-gradient(135deg,transparent 
 @media(max-width:760px){.section-pad{background:rgba(15,17,14,.94)}.site-header,.site-header.is-stuck{background:rgba(17,19,15,.88)}}
 .button,.button--outline,.button--gold,.intro .button--gold,.share-option{color:#fff}
 .site-header{background:transparent!important;border-bottom-color:transparent!important;backdrop-filter:none!important}.site-header.is-stuck{background:#141612ed!important;border-bottom-color:#d7ba7e55!important;backdrop-filter:blur(10px)!important}
-body:after{content:"";position:fixed;z-index:0;inset:0;pointer-events:none;background:url('../video/background.jpeg') center/cover no-repeat;opacity:.18;filter:saturate(.7) sepia(.12)}
+body:after{content:"";position:fixed;z-index:0;inset:0;pointer-events:none;background:url('../images/background.jpg') center/cover no-repeat;opacity:.18;filter:saturate(.7) sepia(.12)}
 .section-pad{background:rgba(15,17,14,.76)}
 .event-card,.gift__card,.gift__address{background:rgba(25,27,23,.82)}
 .countdown,.rsvp{background:rgba(20,22,18,.86)}
@@ -180,3 +180,40 @@ body:after{background:none!important;opacity:0!important}
 @media(max-width:760px){.intro__couple-cutout{left:calc(50% - 10px);width:100vw;height:min(64vh,550px);bottom:3vh;transform:translateX(-50%) scale(1.08)}}
 =======
 >>>>>>> 33eb195cc53dda065785503111f27761bf2da33a
+
+.closing__couple{position:absolute;z-index:0;right:3%;bottom:0;left:auto;transform:none;width:min(440px,46vw);height:88%;object-fit:contain;object-position:center bottom;opacity:.12;pointer-events:none}.closing__content{z-index:1}@media(max-width:760px){.closing__couple{right:50%;transform:translateX(50%);width:min(100vw,420px);height:72%;opacity:.1}}
+
+
+.closing__content{position:relative!important;z-index:2!important;opacity:1!important;visibility:visible!important;color:#fff!important}.closing__content>*{position:relative;z-index:1}.closing__couple{z-index:0!important}
+
+
+.closing{position:relative!important;isolation:isolate;background:radial-gradient(ellipse at center,#25251c,#10110e)!important;color:#fff!important}.closing__image{position:absolute!important;inset:0!important;z-index:-1!important;background:linear-gradient(rgba(16,17,14,.72),rgba(16,17,14,.88)),url('../images/cover.jpg') center 34%/cover!important;opacity:1!important}.closing__content{width:min(760px,calc(100% - 40px));background:rgba(12,14,11,.72)!important;border:1px solid rgba(215,186,126,.5)!important;box-shadow:0 15px 55px rgba(0,0,0,.32)!important;padding:clamp(24px,5vw,48px)!important}.closing__couple{opacity:.1!important}
+
+
+.closing__image{z-index:0!important}.closing__couple{z-index:1!important}.closing__content{z-index:2!important;position:relative!important}
+
+
+.closing__content>.section-mark--light{display:block!important;position:relative!important;z-index:3!important;margin:0 0 31px!important;color:#f0d99b!important;font-size:.72rem!important;letter-spacing:.28em!important;text-shadow:0 2px 8px rgba(0,0,0,.8)!important;opacity:1!important;visibility:visible!important}
+
+
+.closing__couple{left:50%!important;right:auto!important;bottom:0!important;transform:translateX(-50%)!important;width:min(560px,78vw)!important;height:96%!important;object-position:center bottom!important;opacity:.3!important;z-index:1!important}.closing__content{background:rgba(12,14,11,.34)!important;z-index:2!important}@media(max-width:760px){.closing__couple{width:min(110vw,520px)!important;height:88%!important;opacity:.26!important}.closing__content{background:rgba(12,14,11,.4)!important}}
+
+
+.closing__couple{display:none!important}.closing__content>.section-mark--light{display:block!important;opacity:1!important;visibility:visible!important;color:#f0d99b!important}
+
+
+.closing{background:radial-gradient(ellipse at center,#25251c,#10110e)!important}.closing__image{background:linear-gradient(180deg,rgba(20,22,18,.3),rgba(16,17,14,.72))!important}
+
+
+.closing{background:rgba(16,18,15,.38)!important}.closing__image{background:linear-gradient(180deg,rgba(20,22,18,.16),rgba(16,17,14,.4))!important}
+
+
+/* Fully transparent invitation theme */
+body:after{display:none!important}.site-video{opacity:1!important;filter:brightness(.72) saturate(.9)!important}.welcome,.couple,.story,.countdown,.event,.gallery,.rsvp,.gift,.closing,.section-pad,.event-card,.gift__card,.gift__address,.countdown__backdrop,.closing__image,.hero__content,.closing__content{background:transparent!important;backdrop-filter:none!important}.event-card,.gift__card,.gift__address,.section-pad,.hero__content,.closing__content{box-shadow:none!important}.closing__content{border-color:rgba(215,186,126,.42)!important}
+
+body:before{display:none!important}
+
+
+/* 80 percent transparent surfaces */
+.welcome,.couple,.story,.countdown,.event,.gallery,.rsvp,.gift,.closing,.section-pad,.event-card,.gift__card,.gift__address,.countdown__backdrop,.closing__image,.hero__content,.closing__content{background:rgba(20,22,18,.2)!important}
+

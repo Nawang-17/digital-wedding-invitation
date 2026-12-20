@@ -19,14 +19,8 @@
     }
   }
 
-<<<<<<< HEAD
   function renderWishes() {
     const entries = remoteEntries || readLocalEntries();
-=======
-    entries = entries.filter((entry) => !(String(entry.name || '').trim().toLowerCase() === 'adit' && entry.attendance === 'Tidak hadir'));
-    localStorage.setItem(storageKey, JSON.stringify(entries));
-
->>>>>>> 33eb195cc53dda065785503111f27761bf2da33a
     if (!entries.length) {
       list.innerHTML = '<p class="wishes__empty">Jadilah yang pertama mengirimkan doa untuk kami.</p>';
       return;
