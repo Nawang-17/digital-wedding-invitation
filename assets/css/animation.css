@@ -1,0 +1,16 @@
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
+.reveal.is-visible{opacity:1;transform:translateY(0)}
+.person:nth-child(3){transition-delay:.14s}
+.timeline__item:nth-child(2){transition-delay:.1s}
+.timeline__item:nth-child(3){transition-delay:.18s}
+.timeline__item:nth-child(4){transition-delay:.26s}
+.event-card:nth-child(2){transition-delay:.15s}
+.hero__image{animation:hero-background-zoom 18s ease-out both;animation-play-state:paused}
+.hero__content{animation:hero-content-fade 1.2s .2s ease-out both;animation-play-state:paused}
+.hero__caption{animation:hero-content-fade 1.2s .8s ease-out both;animation-play-state:paused}
+.hero.is-active .hero__image,.hero.is-active .hero__content,.hero.is-active .hero__caption{animation-play-state:running}
+@keyframes equalize{to{height:13px}}
+@keyframes scroll{0%{transform:translateY(0);opacity:1}80%,100%{transform:translateY(14px);opacity:0}}
+@keyframes hero-background-zoom{from{transform:scale(1.12)}to{transform:scale(1.02)}}
+@keyframes hero-content-fade{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
